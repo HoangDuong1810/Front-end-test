@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <div class="logo-top">
+                    <span>HA</span>
+                    <div class="logo-line"></div>
+                </div>
+                <div class="logo-bottom">SPORT</div>
+            </div>
+            
+            <!-- Mobile Menu Button -->
+            <button class="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#">HOME</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle">CATALOGS</a>
+                        <div class="dropdown-menu">
+                            <div class="dropdown-content">
+                                <div class="dropdown-sidebar">
+                                    <h3>Activity</h3>
+                                    <h3>Equipment</h3>
+                                    <h3>Women's</h3>
+                                    <h3>Men's</h3>
+                                </div>
+                                
+                                <div class="dropdown-products">
+                                    <div class="product-grid">
+                                        <div class="product-item">
+                                            <img src="/img/boots.png" alt="Boots">
+                                            <h4>Boots</h4>
+                                        </div>
+                                        <div class="product-item">
+                                            <img src="/img/helmets.png" alt="Helmets">
+                                            <h4>Helmets</h4>
+                                        </div>
+                                        <div class="product-item">
+                                            <img src="/img/goggles.png" alt="Goggles">
+                                            <h4>Goggles</h4>
+                                        </div>
+                                        <div class="product-item">
+                                            <img src="/img/bindings.png" alt="Binding">
+                                            <h4>Binding</h4>
+                                        </div>
+                                        <div class="product-item">
+                                            <img src="/img/skate.png" alt="Skis">
+                                            <h4>Skis</h4>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li><a href="#">BLOG</a></li>
+                    <li><a href="#">SHOP</a></li>
+                    <li><a href="#">CONTACT US</a></li>
+                </ul>
+            </nav>
+            <div class="icons">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-heart"></i>
+                <i class="fa-regular fa-user"></i>
+                <i class="fa-solid fa-cart-shopping"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <!-- Sidebar bên trái -->
+            <div class="hero-sidebar">
+                <div class="hero-text-vertical">©2023 Dotcreativemarket</div>
+                <div class="hero-follow">FOLLOW US</div>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <!-- Nội dung hero bên phải -->
+            <div class="hero-content">
+                <div class="hero-number">01</div>
+                <div class="hero-description">
+                    <p>BEGIN BREAKING YOUR LIMITS</p>
+                    <h1>KNOW YOUR LIMITS. SKI BEYOND THEM.</h1>
+                    <a href="#" class="btn">VIEW MORE</a>
+                </div>
+                <img class="hero-image" src="/img/ski.jpg" alt="">
+            </div>
+            <div class="hero-arrows">
+                <i class="fa-solid fa-arrow-left"></i>
+                <i class="fa-solid fa-arrow-right"></i>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const navMenu = document.querySelector('.nav-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenuBtn.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // Close menu when clicking on a link
+        const navLinks = document.querySelectorAll('.nav-menu a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenuBtn.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
